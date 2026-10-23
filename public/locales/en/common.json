@@ -57,10 +57,27 @@
     "title": "Work Experience",
     "jobs": [
       {
+        "title": "Staff Software Engineer",
+        "company": "Inventec",
+        "position": "Staff Software Engineer",
+        "date": "May 2025 - Present",
+        "responsibilities": [
+          "Designed and implemented an AI-powered code review pipeline in Gitea CI/CD, integrating self-hosted LLMs to automate pull request reviews based on project-specific review policies.",
+          "Designed and established AGENTS.md-based guidelines to standardize AI-assisted software development workflows, enforce coding standards, and improve consistency across team projects."
+        ],
+        "techStack": [
+          "Go",
+          "Gitea",
+          "LLM",
+          "AGENTS.md",
+          "Pi Agent"
+        ]
+      },
+      {
         "title": "Senior Backend Developer",
         "company": "RockX (AltStake)",
         "position": "Senior Backend Developer",
-        "date": "Dec 2024 - Present",
+        "date": "Dec 2024 - Jan 2025",
         "responsibilities": [
           "Designed and implemented Slack bot commands to automate workflows and deliver real-time service alerts, improving operational efficiency and issue response time.",
           "Developed and maintained RESTful APIs for seamless interaction with on-chain smart contracts, enabling reliable access to blockchain data and enhancing system integration.",
