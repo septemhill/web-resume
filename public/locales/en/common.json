@@ -60,10 +60,12 @@
         "title": "Staff Software Engineer",
         "company": "Inventec",
         "position": "Staff Software Engineer",
-        "date": "May 2025 - Present",
+        "date": "May 2026 - Present",
         "responsibilities": [
           "Designed and implemented an AI-powered code review pipeline in Gitea CI/CD, integrating self-hosted LLMs to automate pull request reviews based on project-specific review policies.",
-          "Designed and established AGENTS.md-based guidelines to standardize AI-assisted software development workflows, enforce coding standards, and improve consistency across team projects."
+          "Designed and established AGENTS.md-based guidelines to standardize AI-assisted software development workflows, enforce coding standards, and improve consistency across team projects.",
+          "Reusable AI Skills Development: Established a collection of reusable AI Agent Skills to standardize team workflows, encapsulate domain-specific knowledge, and promote consistent execution across development projects.",
+          "Pi Agent Workflow Enforcement Extension: Engineered a custom Pi Agent Extension that programmatically enforces structured development workflows, reducing reliance on LLM context retention and instruction-following capabilities. Implemented execution controls to ensure adherence to predefined skills and development processes, mitigating workflow deviations caused by context-window limitations."
         ],
         "techStack": [
           "Go",
@@ -77,7 +79,7 @@
         "title": "Senior Backend Developer",
         "company": "RockX (AltStake)",
         "position": "Senior Backend Developer",
-        "date": "Dec 2024 - Jan 2025",
+        "date": "Dec 2024 - Jan 2026",
         "responsibilities": [
           "Designed and implemented Slack bot commands to automate workflows and deliver real-time service alerts, improving operational efficiency and issue response time.",
           "Developed and maintained RESTful APIs for seamless interaction with on-chain smart contracts, enabling reliable access to blockchain data and enhancing system integration.",
