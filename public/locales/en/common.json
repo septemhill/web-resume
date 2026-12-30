@@ -65,7 +65,8 @@
           "Designed and implemented an AI-powered code review pipeline in Gitea CI/CD, integrating self-hosted LLMs to automate pull request reviews based on project-specific review policies.",
           "Designed and established AGENTS.md-based guidelines to standardize AI-assisted software development workflows, enforce coding standards, and improve consistency across team projects.",
           "Reusable AI Skills Development: Established a collection of reusable AI Agent Skills to standardize team workflows, encapsulate domain-specific knowledge, and promote consistent execution across development projects.",
-          "Pi Agent Workflow Enforcement Extension: Engineered a custom Pi Agent Extension that programmatically enforces structured development workflows, reducing reliance on LLM context retention and instruction-following capabilities. Implemented execution controls to ensure adherence to predefined skills and development processes, mitigating workflow deviations caused by context-window limitations."
+          "Pi Agent Workflow Enforcement Extension: Engineered a custom Pi Agent Extension that programmatically enforces structured development workflows, reducing reliance on LLM context retention and instruction-following capabilities. Implemented execution controls to ensure adherence to predefined skills and development processes, mitigating workflow deviations caused by context-window limitations.",
+          "Architected and developed a centralized platform for managing factory-specific software packages and version releases. Implemented version access control across factories, software publishing and deprecation workflows, and role-based access control (RBAC) to manage user permissions and distribution policies."
         ],
         "techStack": [
           "Go",
